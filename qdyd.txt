@@ -18,7 +18,9 @@ CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ
 天津文艺,http://192.151.150.154/live/tjtv2.m3u8
 北京文艺,http://107.150.60.122/live/btv2.m3u8
 淘电影,http://bit.famcloud.top:9878/rtp/239.3.1.250:8001
+东森电影,http://62.210.89.250:24696/?id=254f92b676bea289
 东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+美亚电影,http://62.210.89.250:24696/?id=dcaffc337e95821e
 天映频道,https://cdn3.indevs.in/stream/live/typd/#https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/636710.m3u8
 龙华偶像,https://8.fast.hidns.vip/163189/lhox
 山东教育卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
@@ -53,10 +55,13 @@ CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ
 西部电影,http://gxlive.snrtv.com/sx8-SD.m3u8
 陕西都市青春,http://gxlive.snrtv.com/sx2-SD.m3u8
 重温经典,https://cc.123.rr.kg/163189/cwjd
+天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
 龙华经典,https://8.fast.hidns.vip/163189/lhjd
 龙华戏剧,https://8.fast.hidns.vip/163189/lhxj
+靖天电影,http://62.210.89.250:24696/?id=fab5b1956a84e7c6
+靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 CHC家庭影院,http://27.223.169.104:4001/rtp/239.253.254.152:8000
 农林卫视,http://gxlive.snrtv.com/nlws-SD.m3u8
 农林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NONGLIN/G_NONGLIN.m3u8
@@ -72,5 +77,7 @@ CHC家庭影院,http://27.223.169.104:4001/rtp/239.253.254.152:8000
 靖天戏剧台,https://cdn12.178.indevs.in/163189/jtxj
 靖天电影台,https://cdn12.178.indevs.in/163189/jtdy
 靖洋戏剧台,https://cdn12.178.indevs.in/163189/jyxj
+龙祥时代,http://62.210.89.250:24696/?id=3c71776c71f61d96
 龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+东森戏剧,http://62.210.89.250:24696/?id=6ac224b3a8f326ed
 河北都市,http://1.94.31.214/php/hebei.php?id=nmpd
